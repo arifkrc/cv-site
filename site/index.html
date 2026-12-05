@@ -1,11 +1,12 @@
-<!DOCTYPE html><html lang="tr"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>Redirecting...</title><!-- Default fallback (Main Language: Turkish) --><meta http-equiv="refresh" content="0;url=/tr/"><script>
+<!DOCTYPE html><html lang="tr"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width"><title>Redirecting...</title><!-- Default fallback (Main Language: Turkish) --><meta http-equiv="refresh" content="0;url=/cv-site/tr/"><meta name="base-url" content="/cv-site/"><script>
       // Detect browser language and redirect
       // This happens instantly before paint usually
       const lang = navigator.language || navigator.userLanguage || 'tr';
+      const baseUrl = document.querySelector('meta[name="base-url"]').content;
       if (lang.startsWith('en')) {
-        window.location.replace('/en/');
+        window.location.replace(`${baseUrl}en/`);
       } else {
         // Default to Turkish for tr-* and any other non-English language (since main lang is TR)
-        window.location.replace('/tr/');
+        window.location.replace(`${baseUrl}tr/`);
       }
     </script></head> <body style="background-color: #F5F5F7;"> <!-- Empty body, redirect happens immediately --> </body></html>
